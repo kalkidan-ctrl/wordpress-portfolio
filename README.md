@@ -1,1 +1,1 @@
-# wordpress-portfolio
+Hi, I am a beginner to intermediate WordPress developer passionate about building clean, responsive, and user-friendly websites.  ## Skills - WordPress installation & setup - Elementor - Theme customization - Plugin setup - Responsive design - Basic HTML & CSS  ## Projects - Business website (demo) - Personal blog - Landing page - Practice WordPress websites  ## Tools - WordPress - Elementor - LocalWP - cPanel   Contact Email: greatkalkidan@gmail.com Location: Addis Ababa, Ethiopia# wordpress-portfolio
